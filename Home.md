@@ -1,4 +1,4 @@
 ## 設定について
 
 ### Git関連
-* [Gitリポジトリとプロジェクトフォルダーを結びつける手順](https://github.com/ThisLms/blog_backend/wiki/Git%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
+* [Gitリポジトリとプロジェクトフォルダーを結びつける手順](https://github.com/ThisLms/blog_backend/wiki/Git%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%81%A8%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%83%BC%E3%82%92%E7%B5%90%E3%81%B3%E3%81%A4%E3%81%91%E3%82%8B%E6%89%8B%E9%A0%86)
