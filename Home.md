@@ -1,1 +1,2 @@
-Welcome to the blog_backend wiki!
+## 初期設定
+
