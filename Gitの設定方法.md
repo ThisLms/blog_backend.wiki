@@ -20,7 +20,15 @@
    ```bash
    ls -la
    ```
-4. リモートレポジトリーとプロジェクトを連結
+4. ローカルリポジトリに、GitHubのリモートリポジトリを登録します。
+
    ```bash
-   git remote add origin [githubのアドレス]
+   git remote add origin <GitHubリポジトリのURL>
+   ```
+
+   ※ `<GitHubリポジトリのURL>` は、実際のURLに置き換えてください。
+
+5. 接続確認
+   ```bash
+   git remote -v
    ```
